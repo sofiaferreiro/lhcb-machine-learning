@@ -8,11 +8,9 @@
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-6A5ACD?style=for-the-badge)
 ![Particle Physics](https://img.shields.io/badge/Particle_Physics-238636?style=for-the-badge)
 
-![Particle Physics](https://img.shields.io/badge/Particle_Physics-238636?style=for-the-badge)
 
 [![Read Full Thesis](https://img.shields.io/badge/Read_Full_Thesis-PDF-238636?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Bachelor_Thesis_Sofia_Ferreiro_Bello.pdf)
 
-## Project Overview
 ## Project Overview
 
 This project was developed as part of my Bachelor's Thesis in Physics at the Universidade de Santiago de Compostela (USC), completed in July 2023.
